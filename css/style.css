@@ -1,0 +1,806 @@
+
+@charset "UTF-8";
+/*****共通部分*****/
+/* root */
+:root {
+    --colorBase: #E5E3CA;
+    --colorBase2: #F9F9F2;
+    --colorMain: #EF7929;
+    --colorSub: #2691B9;
+    --colorHighlight: #D4400A;
+    --colorTab: #CDCBB3;
+    --colorBgc: #000000;
+    --colorFont: #322727;
+    --colorFont2: #FFFFFF;
+    --colorFontGray: #808080;
+    --btnHeight: 48px;
+}
+
+/* ベース色設定 */
+.header {
+    background-color: var(--colorBase);
+}
+.headerTitle .textHeading {
+    background-color: var(--colorBase);
+}
+.headerBack {
+    background-color: var(--colorBase);
+}
+.footer {
+    background-color: var(--colorMain);
+}
+.tab .tabIndex .tabStatus .orderPoint {
+    background-color: var(--colorBase2);
+}
+
+/* body共通設定 */
+body {
+    font-family: 'Zen Maru Gothic', 'Noto Sans JP', sans-serif;
+    color: var(--colorFont);
+}
+
+/* テキスト類設定 */
+.textNormal {
+    font-family: "Noto Sans JP";
+    font-size: 16px;
+    font-weight: 400;
+    letter-spacing: 10%;
+    line-height: 1.6;
+}
+.textBig {
+    font-family: "Zen Maru Gothic";
+    font-size: 20px;
+    font-weight: 400;
+    letter-spacing: normal;
+    line-height: normal;
+}
+.textBigNumber {
+    font-family: "Noto Sans JP";
+    font-size: 36px;
+    font-weight: 400;
+    letter-spacing: normal;
+    line-height: normal;
+}
+.textHeading {
+    font-family: "Zen Maru Gothic";
+    font-size: 24px;
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: normal;
+}
+.textSmall {
+    font-family: "Noto Sans JP";
+    font-size: 12px;
+    font-weight: 400;
+    letter-spacing: 5%;
+    line-height: 17.4px;
+}
+.textNSBig {
+    font-family: "Noto Sans JP";
+    font-size: 20px;
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: normal;
+}
+.textBtn {
+    font-family: "Zen Maru Gothic";
+    font-size: 20px;
+    font-weight: 500;
+    line-height: normal;
+    letter-spacing: normal;
+}
+.textReceiveNumber {
+    font-family: "Noto Sans JP";
+    font-size: 48px;
+    font-weight: 400;
+    letter-spacing: normal;
+    line-height: normal;
+}
+
+/* フッター */
+.footer {
+    color: var(--colorFont2);
+    height: 62px;
+    text-align: center;
+    padding-top: 10px;
+}
+
+/* ボタン設定 */
+.btn {
+    background-color: var(--colorHighlight);
+    color: var(--colorBase2);
+    margin: 0 auto;
+    text-align: center;
+    padding: 10px 24px;
+    border-radius: 30px;
+}
+
+/* 通知モーダル */
+.notification{
+   background-color: var(--colorBase2);
+   border: 1px solid var(--colorSub) ;
+    border-radius: 10px;
+    position: fixed;   
+    top: 0;      
+    margin: 65px 16px 0;      
+    padding: 10px 24px;
+    width: 92%;       
+    z-index: 9999;
+    display: none;   
+}
+.notMess{
+   text-align: center;
+}
+.notShop{
+   text-align: center;
+}
+
+/* レイアウト幅 */
+.innerWrap {
+    width: 92%;
+    margin: 0 auto;
+}
+
+/*****共通部分*****/
+
+
+
+
+/**↓↓↓↓↓稲の担当↓↓↓↓↓**/
+/* ↓↓↓↓↓↓↓↓↓↓↓↓↓↓　index（稲担当部分）↓↓↓↓↓↓↓↓↓↓↓↓↓↓ */
+
+/*****logo*****/
+
+.index{
+    background-color: var(--colorBase2);
+}
+
+.indexlogo {
+    width: 370px;
+    margin: 120px auto 50px;
+}
+
+.indexlogo img {
+    width: 100%;
+}
+
+/*****logo*****/
+
+/*****btn*****/
+.index .btn {
+    width: 128px;
+    margin-bottom: 232px;
+}
+
+/*****btn*****/
+
+/* ↑↑↑↑↑↑↑↑↑↑↑↑↑↑　index（稲担当部分）↑↑↑↑↑↑↑↑↑↑↑↑↑↑ */
+
+
+
+
+/* ↓↓↓↓↓↓↓↓↓↓↓↓↓↓　OrderStatus（稲担当部分）↓↓↓↓↓↓↓↓↓↓↓↓↓↓ *//* body */
+/* body */
+.orderstatusPage {
+    background-color: #E5E3CA;
+}
+#orderStatus {
+    margin-top: 121px;
+}
+
+
+/* header */
+
+.header {
+    position: fixed;
+    width: 100%;
+    height: 120px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+    padding: 8px;
+    z-index: 100;
+    top: 0;
+    left: 0;
+}
+
+/* header */
+/* tab */
+.tab {
+    display: flex;
+    height: var(--btnHeight);
+}
+
+.tabOpen {
+    background-color: var(--colorBase);
+    width: 50%;
+    border-top: 1px solid var(--colorMain);
+    border-right: 1px solid var(--colorMain);
+    border-left: 1px solid var(--colorMain);
+    border-top-right-radius: 10px;
+    border-top-left-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.tabClose {
+    background-color: var(--colorTab);
+    width: 50%;
+    border-bottom: 1px solid var(--colorMain);
+    border-top-right-radius: 10px;
+    border-top-left-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.colorFontGrey {
+    color: var(--colorFontGray);
+}
+
+.ellipse {
+    background-color: var(--colorHighlight);
+    width: 8px;
+    height: 8px;
+    position: relative;
+    border-radius: 50%;
+    top: -10px;
+}
+
+/* tab */
+/* OrderStatusList */
+.orderAllList {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    margin-top: 16px;
+}
+
+.orderList {
+    background-color: var(--colorBase2);
+    border: 1px solid var(--colorMain);
+    border-radius: 10px;
+    padding: 8px;
+    margin-bottom: 16px;
+}
+
+.orderListShop {
+    text-align: start;
+    margin-top: 8px;
+    margin-bottom: 4px;
+}
+
+.orderListMenu {
+    text-align: start;
+    margin-bottom: 2px;
+    display: flex;
+    gap: 32px;
+}
+
+.orderListNumber {
+    text-align: start;
+    font-size: 20px;
+    font-weight: 400;
+    margin-top: 8px;
+    margin-bottom: 8px;
+}
+
+/* OrderStatusList Colorとborder*/
+.orderListCooking {
+    color: var(--colorBase2);
+    background-color: var(--colorMain);
+    border-radius: 30px;
+}
+
+.orderListCooked {
+    color: var(--colorBase2);
+    background-color: var(--colorHighlight);
+    border-radius: 30px;
+}
+
+.orderListReceived {
+    color: var(--colorFontGray);
+    background-color: var(--colorBase);
+    border-radius: 30px;
+}
+
+.orderListShop,
+.orderListMenu,
+.orderListNumber {
+    color: var(--colorFont);
+}
+
+/* OrderStatusList Color*/
+/* OrderStatusList */
+
+
+/* ↑↑↑↑↑↑↑↑↑↑↑↑↑↑　OrderStatus（稲担当部分） ↑↑↑↑↑↑↑↑↑↑↑↑↑↑*/
+
+/* ↓↓↓↓↓↓↓↓↓↓↓↓↓↓　shoplist（岡本担当部分）↓↓↓↓↓↓↓↓↓↓↓↓↓↓ */
+
+/* header */
+
+.header {
+    position: fixed;
+    width: 100%;
+    height: 120px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+    padding: 8px;
+    z-index: 100;
+    top: 0;
+    left: 0;
+}
+
+/* 全体 */
+
+.shoplist {
+    background-color: var(--colorBase);
+}
+/* 店舗リスト */
+
+.shopAllList {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 16px 0;
+}
+
+.shopList {
+    border: 1px solid var(--colorMain);
+    border-radius: 10px;
+    padding: 0 8px 8px 8px;
+    background-color: var(--colorBase2);
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+#shoplist{
+    margin-top: 121px;
+}
+
+.shoplistTop {
+    display: flex;
+    justify-content: space-between;
+    height: var(--btnHeight);
+    border-bottom: 1px dotted var(--colorMain);
+}
+
+.shoplistTop h3 {
+    align-self: center;
+}
+
+.orderBtn {
+    display: flex;
+    align-self: center;
+    color: var(--colorHighlight);
+    gap: 10px;
+}
+
+.shopNumber {
+    margin-right: 10px;
+}
+
+.shopDetail {
+    display: flex;
+    gap: 8px;
+}
+
+.shopPhoto {
+    width: 124px;
+}
+
+.shopPhoto img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.shopDetail p {
+    width: 100%;
+}
+
+
+/* ↑↑↑↑↑↑↑↑↑↑↑↑↑↑　shoplist（岡本担当部分） ↑↑↑↑↑↑↑↑↑↑↑↑↑↑*/
+
+
+/* ↓↓↓↓↓↓↓↓↓↓↓↓↓↓　　menu画面のモーダルウィンドウ（岡本担当部分）　↓↓↓↓↓↓↓↓↓↓↓↓↓↓ */
+
+/* チェックボックスの非表示 */
+.modalCheckbox {
+    display: none;
+}
+
+/* 背景のグレー */
+.modal {
+    display: none;
+}
+
+/* モーダルのベースデザイン */
+.menuMordal {
+    width: 346px;
+    margin: 0 auto;
+    padding: 8px;
+    background-color: var(--colorBase2);
+    border: 1px solid var(--colorMain);
+    border-radius: 10px;
+    z-index: 5;
+    position: fixed;
+    left: 50%;
+    top: 50%;
+    transform: translateX(-50%) translateY(-50%);
+}
+
+.menuMordalInner {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 8px;
+    margin-top: -33px;
+}
+
+.menuMordalName {
+    color: var(--colorHighlight);
+}
+
+.menuMordalText {
+    padding: 16px 0;
+}
+
+.menuMordalText p {
+    text-align: left;
+}
+
+/* モーダルの写真配置 */
+.menuMordalPhoto img {
+    width: 100%;
+    height: 149px;
+    object-fit: cover;
+}
+
+/* モーダルの閉じるボタンの配置 */
+
+.menuModalTop .close img {
+    position: relative;
+    left: 288px;
+    bottom: 150px;
+}
+
+.modalVacant {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 3;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 200%;
+    background-color: rgb(0 0 0 / 20%);
+}
+
+.modalCheckbox:checked+.modal {
+    display: flex;
+}
+
+/* ↑↑↑↑↑↑↑↑↑↑↑↑↑↑　　menu画面のモーダルウィンドウ（岡本担当部分）  ↑↑↑↑↑↑↑↑↑↑↑↑↑↑ */
+
+
+/****** menu画面（担当：鐘ヶ江） ******/
+/* menuのヘッダー */
+.HeaderWide{
+    width: 100%;
+    margin: 0 auto;
+}
+.menuHeader{
+    height: 168px;
+    display: flex;
+    align-items: flex-end;
+    padding: 8px;
+    color: var(--colorFont);
+    position: fixed;
+    z-index: 2;
+    width: 100%;
+}
+.menuHeaderTitle a {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.menuHeaderShopImg{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* 背景 */
+.menuAll{
+    background-color: var(--colorBase);
+}
+
+/* 商品リスト 全体 */
+.menuAllList{
+  box-sizing: border-box;
+  padding: 184px 0 16px;
+  color: var(--colorFont);
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 10px 0;
+  max-width: 370px;
+  margin: 0 auto;
+}
+
+/* 商品リスト　個別 */
+.menuList{
+  background-color: var(--colorBase2);
+  border: 1px solid var(--colorMain);
+  width: 177px;
+  height: 270px;
+  padding: 8px;
+  border-radius: 10px;
+  margin: 0 auto;
+}
+.menuListPhoto{
+  align-items: center;
+  object-fit: cover;
+    width: 159px;
+    height: 149px;
+}
+.menuListSet{
+  position: relative;
+}
+.menuListInfo{
+  position: absolute; 
+  right: 0;
+}
+
+.menuListName{
+  height: 56px;
+  padding: 8px 0;
+}
+.menuListPricePull{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.menuListPulldown{
+  text-align: center;
+  width: 72px;
+  height: 24px;
+  border: 1px solid var(--colorFont);
+  background-color: var(--colorBase);
+   background: var(--colorBase) url(/images/down-fill.svg) no-repeat 90% 50%;
+   padding-right: 16px;
+   box-sizing: border-box;
+}
+.menuListPriceTax{
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+
+/* 合計 */
+.menuListTotal{
+  display: flex;
+  justify-content: space-between;
+  color: var(--colorFont);
+  height: 36px;
+  align-items: center;
+}
+.menuListPieces{
+  display: flex;
+  width: 119px;
+  justify-content: space-between;
+}
+.menuListMoney{
+  display: flex;
+  width: 156px;
+  justify-content: space-between;
+}
+
+/* menuのボタン */
+.menuBtn{
+  width: 168px;
+  margin: 8px auto 32px;
+}
+
+.menuBtn input{
+    vertical-align: baseline;
+}
+
+/****** menu ここまで ******/
+
+
+
+/* pay */
+
+.payHeader{
+    height: 168px;
+    display: flex;
+    align-items: flex-end;
+    padding: 8px;
+    color: var(--colorFont);
+    position: fixed;
+    z-index: 2;
+    width: 100%;
+}
+
+.payHeaderTitle a {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+
+/* header店舗名+logo */
+.payHeaderShopImg{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.payMain{
+    padding-top: 224px;
+    background-color: var(--colorBase2);
+}
+/* tableの編集 */
+
+.simpleTable {
+  width: 90%;
+  margin: 0 auto;
+  border: 1px solid  #EF7929;
+  overflow: hidden;
+  border-spacing: 0;
+  border-radius: 10px;
+  margin-bottom: 72px;
+  border-collapse: separate;
+  
+}
+/* overflow: hidden?を入れると外枠が消えるが
+消すと角丸が反映されない */
+
+.simpleTable th,
+.simpleTable td {
+  padding: 5px;
+  border-bottom: 1px dotted #EF7929;
+  border-left: none;
+  border-right: none;
+}
+
+
+
+table tr:first-child th,
+table tr:first-child td {
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+/* 注文内容 */
+
+.paymentList {
+    font-family: "Noto Sans JP";
+    font-size: 16px;
+    font-weight: 400;
+    letter-spacing: 10%;
+    line-height: 1.6;
+  }
+
+.payPhoto img{
+    width: 70.7px;
+    height: 76px;
+}
+
+/* 1行目のタイトル */
+.titleRow th {
+  font-family: "Zen Maru Gothic";
+  padding: 50px;
+  color: #322727;
+  text-align: center;
+  font-size: 24px;
+}
+
+/* 写真がある行 */
+.contentRow {
+  height: 130px;
+}
+
+/* 写真のセル */
+.imageCell {
+  width: 35%;
+  padding: 10px;
+  text-align: center;
+  vertical-align: middle;
+}
+
+/* 写真 */
+.imageCell img {
+  display: block;
+  width: 70.7px;
+  height: 76px;
+  object-fit: cover;
+}
+
+/* テキストのセル */
+.textCell {
+  font-family: "Zen Maru Gothic";
+  width: 65%;
+  padding: 12px 16px;
+  text-align: center;
+  vertical-align: middle;
+}
+
+/* テキスト */
+.textCell p,
+.textOnlyRow p {
+  margin: 4px 0;
+  line-height: 1.6;
+}
+
+/* テキスト1行目 */
+.textCell p:first-child {
+  font-size: 18px;
+}
+
+/* 5行目 */
+.textOnlyRow td {
+  padding: 16px;
+  text-align: center;
+}
+
+/* ボタン */
+.payBtn {
+    margin: 16px auto;
+    width: 168px;
+}
+.payBtn input{
+    vertical-align: baseline;
+}
+
+.payTextSmall{
+    text-align: center;
+    padding-bottom: 40px;
+}
+
+
+.menuHeaderTitle a {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.menuHeaderShopImg{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+/*ここからcompleteページ小野作成分*/
+.completeList{
+    background-color: var(--colorBase2);
+}
+
+.innerWrap{
+    width: 92%;
+    margin: 0 auto;
+}
+.compTopMes{
+    margin-top: 104px;
+    margin-bottom: 72px;
+    text-align: center;
+}
+.compNumber{
+    text-align: center;
+}
+.compNumSerial{
+    margin-bottom: 72px;
+    text-align: center;
+}
+.compBottomMes{
+    margin-bottom: 88px;
+}
+.compBottomMes p{
+    margin-bottom: 12px;
+}
+.compbtn{
+    width: 300px;
+    margin-bottom: 267px;
+}

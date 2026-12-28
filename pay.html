@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>決済確定 | ふくおか餃子FESモバイルオーダー</title>
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=M+PLUS+1p&family=Zen+Maru+Gothic&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <header class="header payHeader">
+    <div class="HeaderWide">
+      <div class="payHeaderTitle">
+        <a href="menu.html">
+          <img src="images/back.svg" alt="店舗一覧へ戻るための矢印">
+          <p class="headerBack textNormal">戻る</p>
+        </a>
+      </div>
+      <div class="payHeaderShopImg">
+        <h2 class="headerShop textHeading">01 博多ぎょうざ堂</h2>
+        <h1>
+          <a href="pay.html"><img src="images/logo_small.svg" alt="ふくおか餃子フェスと２つの餃子のイラストが赤茶色で書かれている。"></a>
+        </h1>
+      </div>
+    </div>
+  </header>
+  <main class="payMain">
+    <div class="notification textBig">
+      <p class="notMess textBig">ご注文の商品ができあがりました！</p>
+      <p class="notShop textBig">01 博多ぎょうざ堂</p>
+    </div>
+    <table class="simpleTable">
+      <tbody>
+        <!-- 1行目：タイトル -->
+        <div class="orderDetails textHeading">
+          <tr class="titleRow">
+            <th colspan="2">ご注文内容</th>
+          </tr>
+        </div>
+        <!-- 2行目 -->
+        <tr class="contentRow">
+          <td class="imageCell">
+            <div class="payPhoto"><img src="images/01_hakata-gyozado/yaki-gyoza.jpg" alt="肉汁あふれる焼き餃子の写真">
+            </div>
+          </td>
+          <td class="textCell">
+            <p class="textNormal">肉汁あふれる焼き餃子</p>
+            <p class="textNormal">1個
+              580円</p>
+          </td>
+        </tr>
+        <!-- 3行目 -->
+        <tr class="contentRow">
+          <td class="imageCell">
+            <img src="images/01_hakata-gyozado/teppan-gyoza.jpg" alt="一口で食べれる鉄鍋餃子の写真">
+          </td>
+          <td class="textCell">
+            <p class="textNormal">ひとくち鉄鍋餃子</p>
+            <p class="textNormal">1個
+              650円</p>
+          </td>
+        </tr>
+        <!-- 4行目 -->
+        <tr class="contentRow">
+          <td class="imageCell">
+            <img src="images/01_hakata-gyozado/sumotsu.jpg" alt="小鉢に盛り付けた茹でた酢もつに薬味のせ">
+          </td>
+          <td class="textCell">
+            <p class="textNormal">博多酢もつの写真</p>
+            <p class="textNormal">1個
+              400円</p>
+          </td>
+        </tr>
+        <tr class="textOnlyRow">
+          <td colspan="2">
+            <div class="textBig">
+              <p>合計金額</p>
+            </div>
+            <div class="textBigNumber">
+              <p>1630円</p>
+            </div>
+          </td>
+        </tr>
+        </td>
+        </tr>
+      </tbody>
+    </table>
+
+    <form action="complete.html">
+      <div class="btn payBtn  textBtn">
+        <input type="submit" value="ご注文を確定">
+      </div>
+    </form>
+    <div class="textSmall payTextSmall">
+      <p>※決済方法はPayPayのみとなります。</p>
+    </div>
+  </main>
+
+
+  <footer class="footer">
+    <small class="textSmall">©2026 fukuokagyozafes</small>
+  </footer>
+</body>
+
+</html>
